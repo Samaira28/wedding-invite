@@ -1,0 +1,8 @@
+{
+  "name": "Rahul & Samaira — Wedding Invitation",
+  "description": "Interactive Indian wedding invitation for Rahul Sharma and Samaira Baronia, celebrating February 9–14, 2027 in Mandla and Pune.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
